@@ -7,15 +7,15 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : "Alex Kovalenko"
+name                     : "Alex Kovalenko"
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Materials Science and Engineering student at Cornell. I like researching energy materials and their potential for humanitarian and enviornmental impacts."
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: desert # light/default, dark, aqua, or desert
 
 sass:
   style: compressed
