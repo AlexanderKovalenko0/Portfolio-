@@ -14,7 +14,7 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 > PDF File of all work:
 ## Supporting Calculations
 
-[View full engineering calculations (PDF)](./TrussProject.pdf)
+[View full engineering calculations (PDF)](./projects/TrussProject.pdf)
 
 <iframe
     src="./calculations.pdf"
