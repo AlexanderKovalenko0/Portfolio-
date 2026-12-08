@@ -14,10 +14,10 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 > PDF File of all work:
 ## Supporting Calculations
 
-[View full engineering calculations (PDF)](./projects/TrussProject.pdf)
+[View full engineering calculations (PDF)]({{ '/assets/TrussProject.pdf' | relative_url }})
 
 <iframe
-    src="./projects/calculations.pdf"
+    src="{{ '/assets/TrussProject.pdf' | relative_url }}"
     width="100%"
     height="800px">
 </iframe>
